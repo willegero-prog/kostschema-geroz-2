@@ -1,0 +1,27 @@
+{
+  "name": "kostschema-geroz-2",
+  "version": "1.0.0",
+  "description": "A beautiful, futuristic meal planning website that creates personalized weekly nutrition plans based on your body metrics, goals, and training schedule. **100% FREE** - Create your custom meal plan template with macronutrient breakdowns.",
+  "main": "script.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "node tests/weight-engine.test.mjs",
+    "start": "python3 server.py"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/willegero-prog/kostschema-geroz-2.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/willegero-prog/kostschema-geroz-2/issues"
+  },
+  "homepage": "https://github.com/willegero-prog/kostschema-geroz-2#readme",
+  "dependencies": {
+    "@vercel/speed-insights": "^2.0.0"
+  }
+}
